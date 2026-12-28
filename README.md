@@ -62,7 +62,7 @@ Posts belong to a feed, not to a user. A user sees a post because they follow it
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/alagiehafigue/siteread.git
 cd siteread
 npm install
 ```
